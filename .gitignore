@@ -1,0 +1,5 @@
+node_modules/
+dist/
+data/candidates.json
+.wrangler/
+.DS_Store

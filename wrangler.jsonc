@@ -1,0 +1,17 @@
+{
+  // Static site for the Cloudflare Worker already named fidgetswelcome.
+  // There is no Worker script. Cloudflare serves the files in dist/.
+  "name": "fidgetswelcome",
+  "compatibility_date": "2026-12-31",
+  "assets": {
+    "directory": "./dist",
+    "not_found_handling": "404-page"
+  },
+  // Required by `npx wrangler preview`, which Workers Builds runs for pull requests.
+  "previews": {},
+  // Workers Builds currently has no dashboard build command, so deploy and
+  // preview must install and build before uploading dist/.
+  "build": {
+    "command": "npm ci && npm run build"
+  }
+}

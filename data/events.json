@@ -1,0 +1,2078 @@
+{
+  "site": "Fidgets Welcome",
+  "updated": "2026-12-31",
+  "sourceCount": 52,
+  "events": [
+    {
+      "id": "smnc-animals-for-all",
+      "title": "Animals for All: Tarantula Exhibition Sensory Friendly Evenings",
+      "venue": "Stamford Museum & Nature Center (Bendel Mansion)",
+      "address": "check with venue",
+      "town": "Stamford",
+      "area": "greenwich-stamford",
+      "areaLabel": "Greenwich / Stamford, CT",
+      "category": "museum",
+      "ages": "check with venue",
+      "ageMin": null,
+      "ageMax": null,
+      "allAges": false,
+      "description": "An evening visit to the Tarantulas: Alive & Up Close exhibition in a small group setting.",
+      "blurb": "An evening visit to the Tarantulas: Alive & Up Close exhibition in a small group setting.",
+      "details": "Members and non-members: free. Registration required; register each member of your party 3 and older. Limited to 40 participants. Registrants may arrive anytime between 6 and 6:45 PM.",
+      "costNote": "The listing says this event is free.",
+      "dates": [
+        "2026-12-29"
+      ],
+      "startDate": "2026-12-29",
+      "endDate": "2026-12-29",
+      "dateLabel": "Tue, Dec 29, 2026",
+      "timeLabel": "6:00–7:00 PM",
+      "sourceName": "Stamford Museum & Nature Center",
+      "sourceUrl": "https://www.stamfordmuseum.org/event/animals-for-all-tarantula-exhibition-sensory-friendly-evenings-2/",
+      "sensoryNotes": [
+        "Listed by Stamford Museum & Nature Center as a sensory-friendly event.",
+        "Stamford Museum & Nature Center listing: a small group, sensory-friendly evening."
+      ],
+      "occurrences": [
+        {
+          "date": "2026-12-29",
+          "url": "https://www.stamfordmuseum.org/event/animals-for-all-tarantula-exhibition-sensory-friendly-evenings-2/"
+        }
+      ]
+    },
+    {
+      "id": "bedford-jumanji",
+      "title": "Jumanji: Open World (Sensory Screening)",
+      "venue": "Bedford Playhouse",
+      "address": "check with venue",
+      "town": "Bedford",
+      "area": "northern",
+      "areaLabel": "Northern Westchester",
+      "category": "film",
+      "ages": "check with venue",
+      "ageMin": null,
+      "ageMax": null,
+      "allAges": false,
+      "description": "A screening of Jumanji: Open World. Bedford Playhouse labels this showtime sensory-friendly.",
+      "blurb": "A screening of Jumanji: Open World.",
+      "details": "Run time 121 min. Ticket price not stated on the listing.",
+      "costNote": "check with venue",
+      "dates": [
+        "2027-01-02"
+      ],
+      "startDate": "2027-01-02",
+      "endDate": "2027-01-02",
+      "dateLabel": "Sat, Jan 2, 2027",
+      "timeLabel": "4:00 PM. End time: check with venue",
+      "sourceName": "Bedford Playhouse",
+      "sourceUrl": "https://bedfordplayhouse.org/showtimes/jumanji-open-world-1-2-27-400-pm/",
+      "sensoryNotes": [
+        "Listed by Bedford Playhouse as a sensory-friendly event.",
+        "Bedford Playhouse series page: softer sound, dimmed lights, and the freedom to move, talk, or sing along."
+      ],
+      "occurrences": [
+        {
+          "date": "2027-01-02",
+          "url": "https://bedfordplayhouse.org/showtimes/jumanji-open-world-1-2-27-400-pm/"
+        }
+      ]
+    },
+    {
+      "id": "jbfc-ponyo",
+      "title": "Ponyo",
+      "venue": "Jacob Burns Film Center",
+      "address": "check with venue",
+      "town": "Pleasantville",
+      "area": "northern",
+      "areaLabel": "Northern Westchester",
+      "category": "film",
+      "ages": "All ages",
+      "ageMin": 0,
+      "ageMax": 17,
+      "allAges": true,
+      "description": "Ponyo. Jacob Burns Film Center marks this showtime as a sensory-friendly screening.",
+      "blurb": "Ponyo.",
+      "details": "All Ages screenings are $5 for everyone. Rated G. 101 min.",
+      "costNote": "All Ages screenings are $5 for everyone.",
+      "dates": [
+        "2027-01-03"
+      ],
+      "startDate": "2027-01-03",
+      "endDate": "2027-01-03",
+      "dateLabel": "Sun, Jan 3, 2027",
+      "timeLabel": "11:00 AM. End time: check with venue",
+      "sourceName": "Jacob Burns Film Center",
+      "sourceUrl": "https://burnsfilmcenter.org/booking/ponyo/",
+      "sensoryNotes": [
+        "Listed by Jacob Burns Film Center as a sensory-friendly screening.",
+        "Jacob Burns Film Center accessibility page: lights turned up, sound turned down, open captions, no trailers, and audiences may move, talk, or make noise."
+      ],
+      "occurrences": [
+        {
+          "date": "2027-01-03",
+          "url": "https://burnsfilmcenter.org/booking/ponyo/"
+        }
+      ]
+    },
+    {
+      "id": "gl-baby-rave",
+      "title": "Drop the Blocks: Baby Rave Toddler Techno Winter Edition",
+      "venue": "Greenwich Library (Marx Family Black Box Theater)",
+      "address": "check with venue",
+      "town": "Greenwich",
+      "area": "greenwich-stamford",
+      "areaLabel": "Greenwich / Stamford, CT",
+      "category": "library",
+      "ages": "8 months to 5 years",
+      "ageMin": 0,
+      "ageMax": 5,
+      "allAges": false,
+      "description": "A dance party for little ones and their caregivers with upbeat music, colorful lights, bubbles, and scarves. The listing says noise-reduction headphones will be available for children who may benefit from a quieter listening experience.",
+      "blurb": "A dance party for little ones and their caregivers with upbeat music, colorful lights, bubbles, and scarves.",
+      "details": "Babies 8 months to 5 years. Listing asks you to register everyone who will attend. Arrive on time; no admittance 10 minutes after the start. Cost not stated.",
+      "costNote": "check with venue",
+      "dates": [
+        "2027-01-05"
+      ],
+      "startDate": "2027-01-05",
+      "endDate": "2027-01-05",
+      "dateLabel": "Tue, Jan 5, 2027",
+      "timeLabel": "11:00–11:30 AM",
+      "sourceName": "Greenwich Library",
+      "sourceUrl": "https://greenwichlibrary.libcal.com/event/18044359",
+      "sensoryNotes": [
+        "Greenwich Library listing: noise-reduction headphones will be available for children who may benefit from a quieter listening experience."
+      ],
+      "occurrences": [
+        {
+          "date": "2027-01-05",
+          "url": "https://greenwichlibrary.libcal.com/event/18044359"
+        }
+      ]
+    },
+    {
+      "id": "gl-cozy-coloring",
+      "title": "Cozy Coloring Club",
+      "venue": "Greenwich Library (Children's Constellation Room)",
+      "address": "check with venue",
+      "town": "Greenwich",
+      "area": "greenwich-stamford",
+      "areaLabel": "Greenwich / Stamford, CT",
+      "category": "library",
+      "ages": "All ages",
+      "ageMin": 0,
+      "ageMax": 17,
+      "allAges": true,
+      "description": "A drop-in coloring session over a two-hour window, with coloring pages and supplies provided. Come for as much of the window as suits you.",
+      "blurb": "A drop-in coloring session over a two-hour window, with coloring pages and supplies provided.",
+      "details": "All ages with a parent or caregiver; children 5 and under must have a caregiver in the room. Drop-in. Cost not stated.",
+      "costNote": "check with venue",
+      "dates": [
+        "2027-01-06",
+        "2027-01-13"
+      ],
+      "startDate": "2027-01-06",
+      "endDate": "2027-01-13",
+      "dateLabel": "Wed, Jan 6, 2027 (also Wed, Jan 13)",
+      "timeLabel": "10:00 AM–12:00 PM",
+      "sourceName": "Greenwich Library",
+      "sourceUrl": "https://greenwichlibrary.libcal.com/event/17949454",
+      "sensoryNotes": [],
+      "occurrences": [
+        {
+          "date": "2027-01-06",
+          "url": "https://greenwichlibrary.libcal.com/event/17949454"
+        },
+        {
+          "date": "2027-01-13",
+          "url": "https://greenwichlibrary.libcal.com/event/17949454"
+        }
+      ]
+    },
+    {
+      "id": "hpl-train-time",
+      "title": "Train Time",
+      "venue": "Harrison Public Library (Community Room)",
+      "address": "check with venue",
+      "town": "Harrison",
+      "area": "central",
+      "areaLabel": "Central Westchester",
+      "category": "library",
+      "ages": "All ages",
+      "ageMin": 0,
+      "ageMax": 17,
+      "allAges": true,
+      "description": "Open play with the library's toy trains. Children can play at their own pace.",
+      "blurb": "Open play with the library's toy trains.",
+      "details": "All ages. Open play time. Cost and registration not stated.",
+      "costNote": "check with venue",
+      "dates": [
+        "2026-12-22",
+        "2027-01-05",
+        "2027-01-12",
+        "2027-01-19",
+        "2027-01-26"
+      ],
+      "startDate": "2026-12-22",
+      "endDate": "2027-01-26",
+      "dateLabel": "Tue, Dec 22, 2026, 3:30 PM; Tuesdays Jan 5, 12, 19, 26, 10:30 AM",
+      "timeLabel": "10:30 AM. End time: check with venue",
+      "sourceName": "Harrison Public Library",
+      "sourceUrl": "https://harrisonpl.libcal.com/event/17776795",
+      "sensoryNotes": [],
+      "occurrences": [
+        {
+          "date": "2026-12-22",
+          "url": "https://harrisonpl.libcal.com/event/17776795"
+        },
+        {
+          "date": "2027-01-05",
+          "url": "https://harrisonpl.libcal.com/event/17776795"
+        },
+        {
+          "date": "2027-01-12",
+          "url": "https://harrisonpl.libcal.com/event/17776795"
+        },
+        {
+          "date": "2027-01-19",
+          "url": "https://harrisonpl.libcal.com/event/17776795"
+        },
+        {
+          "date": "2027-01-26",
+          "url": "https://harrisonpl.libcal.com/event/17776795"
+        }
+      ]
+    },
+    {
+      "id": "hpl-block-play",
+      "title": "Block Play",
+      "venue": "Harrison Public Library (Community Room)",
+      "address": "check with venue",
+      "town": "Harrison",
+      "area": "central",
+      "areaLabel": "Central Westchester",
+      "category": "library",
+      "ages": "All ages",
+      "ageMin": 0,
+      "ageMax": 17,
+      "allAges": true,
+      "description": "Open play with blocks of different sizes and textures.",
+      "blurb": "Open play with blocks of different sizes and textures.",
+      "details": "All ages. Open play time. Cost and registration not stated.",
+      "costNote": "check with venue",
+      "dates": [
+        "2027-01-07",
+        "2027-01-14",
+        "2027-01-21",
+        "2027-01-28"
+      ],
+      "startDate": "2027-01-07",
+      "endDate": "2027-01-28",
+      "dateLabel": "Thursdays Jan 7, 14, 21, 28, 2027",
+      "timeLabel": "10:30–11:30 AM",
+      "sourceName": "Harrison Public Library",
+      "sourceUrl": "https://harrisonpl.libcal.com/event/18228666",
+      "sensoryNotes": [],
+      "occurrences": [
+        {
+          "date": "2027-01-07",
+          "url": "https://harrisonpl.libcal.com/event/18228666"
+        },
+        {
+          "date": "2027-01-14",
+          "url": "https://harrisonpl.libcal.com/event/18228666"
+        },
+        {
+          "date": "2027-01-21",
+          "url": "https://harrisonpl.libcal.com/event/18228666"
+        },
+        {
+          "date": "2027-01-28",
+          "url": "https://harrisonpl.libcal.com/event/18228666"
+        }
+      ]
+    },
+    {
+      "id": "gl-legos-wee",
+      "title": "Stories and LEGOS for Wee Ones (Pre-K)",
+      "venue": "Byram Shubert Library (Community Room), Greenwich",
+      "address": "check with venue",
+      "town": "Greenwich",
+      "area": "greenwich-stamford",
+      "areaLabel": "Greenwich / Stamford, CT",
+      "category": "library",
+      "ages": "Ages 1 to 5",
+      "ageMin": 1,
+      "ageMax": 5,
+      "allAges": false,
+      "description": "A story followed by open LEGO play with easy-to-build pieces for little hands.",
+      "blurb": "A story followed by open LEGO play with easy-to-build pieces for little hands.",
+      "details": "Preschool ages, 1 to 5. Cost and registration not stated.",
+      "costNote": "check with venue",
+      "dates": [
+        "2027-01-11"
+      ],
+      "startDate": "2027-01-11",
+      "endDate": "2027-01-11",
+      "dateLabel": "Mon, Jan 11, 2027",
+      "timeLabel": "11:00 AM–12:00 PM",
+      "sourceName": "Byram Shubert Library (Community Room), Greenwich",
+      "sourceUrl": "https://greenwichlibrary.libcal.com/event/18181340",
+      "sensoryNotes": [],
+      "occurrences": [
+        {
+          "date": "2027-01-11",
+          "url": "https://greenwichlibrary.libcal.com/event/18181340"
+        }
+      ]
+    },
+    {
+      "id": "ipl-music-movement",
+      "title": "Music & Movement",
+      "venue": "Irvington Public Library (Program Room)",
+      "address": "check with venue",
+      "town": "Irvington",
+      "area": "southern",
+      "areaLabel": "Southern Westchester",
+      "category": "library",
+      "ages": "Walking toddlers to preschool age",
+      "ageMin": 1,
+      "ageMax": 5,
+      "allAges": false,
+      "description": "Songs, dancing, parachute time, and bubbles.",
+      "blurb": "Songs, dancing, parachute time, and bubbles.",
+      "details": "Walking toddlers to preschool age. Registration required and limited to 18 children; no walk-ins. Sign up for each week individually. Cost not stated.",
+      "costNote": "check with venue",
+      "dates": [
+        "2027-01-12",
+        "2027-01-26"
+      ],
+      "startDate": "2027-01-12",
+      "endDate": "2027-01-26",
+      "dateLabel": "Tue, Jan 12, 2027 (also Tue, Jan 26)",
+      "timeLabel": "10:00–10:30 AM (second session 10:45–11:15 AM)",
+      "sourceName": "Irvington Public Library",
+      "sourceUrl": "https://irvingtonlibrary.libcal.com/event/18042795",
+      "sensoryNotes": [],
+      "occurrences": [
+        {
+          "date": "2027-01-12",
+          "url": "https://irvingtonlibrary.libcal.com/event/18042795"
+        },
+        {
+          "date": "2027-01-26",
+          "url": "https://irvingtonlibrary.libcal.com/event/18042795"
+        }
+      ]
+    },
+    {
+      "id": "gpl-mindfulness",
+      "title": "Music, Movement and Mindfulness - Children 24 months and older",
+      "venue": "Greenburgh Public Library (Multipurpose Room)",
+      "address": "check with venue",
+      "town": "Greenburgh",
+      "area": "central",
+      "areaLabel": "Central Westchester",
+      "category": "library",
+      "ages": "24 months and older",
+      "ageMin": 2,
+      "ageMax": 17,
+      "allAges": false,
+      "description": "A short music and movement session. The listing invites families to come sing, move, and find their calm.",
+      "blurb": "A short music and movement session.",
+      "details": "Two age sessions. Cost not stated; online registration not enabled on the listing.",
+      "costNote": "check with venue",
+      "dates": [
+        "2027-01-15"
+      ],
+      "startDate": "2027-01-15",
+      "endDate": "2027-01-15",
+      "dateLabel": "Fri, Jan 15, 2027",
+      "timeLabel": "11:00–11:30 AM (lap babies to 24 months session 10:15–10:45 AM)",
+      "sourceName": "Greenburgh Public Library",
+      "sourceUrl": "https://greenburghlibrary.libcal.com/event/17913702",
+      "sensoryNotes": [],
+      "occurrences": [
+        {
+          "date": "2027-01-15",
+          "url": "https://greenburghlibrary.libcal.com/event/17913702"
+        }
+      ]
+    },
+    {
+      "id": "gl-read-dog",
+      "title": "R.E.A.D. to a Dog (All Ages)",
+      "venue": "Byram Shubert Library (Community Room), Greenwich",
+      "address": "check with venue",
+      "town": "Greenwich",
+      "area": "greenwich-stamford",
+      "areaLabel": "Greenwich / Stamford, CT",
+      "category": "library",
+      "ages": "All ages",
+      "ageMin": 0,
+      "ageMax": 17,
+      "allAges": true,
+      "description": "Children read aloud to a trained therapy dog. The listing describes a relaxed, supportive environment.",
+      "blurb": "Children read aloud to a trained therapy dog.",
+      "details": "All ages. Cost and registration not stated.",
+      "costNote": "check with venue",
+      "dates": [
+        "2027-01-20"
+      ],
+      "startDate": "2027-01-20",
+      "endDate": "2027-01-20",
+      "dateLabel": "Wed, Jan 20, 2027",
+      "timeLabel": "3:15–4:15 PM",
+      "sourceName": "Byram Shubert Library (Community Room), Greenwich",
+      "sourceUrl": "https://greenwichlibrary.libcal.com/event/18181746",
+      "sensoryNotes": [
+        "Byram Shubert Library (Community Room), Greenwich listing: a relaxed, supportive environment."
+      ],
+      "occurrences": [
+        {
+          "date": "2027-01-20",
+          "url": "https://greenwichlibrary.libcal.com/event/18181746"
+        }
+      ]
+    },
+    {
+      "id": "ipl-perler",
+      "title": "Perler Bead Makerspace",
+      "venue": "Irvington Public Library (Program Room)",
+      "address": "check with venue",
+      "town": "Irvington",
+      "area": "southern",
+      "areaLabel": "Southern Westchester",
+      "category": "library",
+      "ages": "Ages 7 to 12",
+      "ageMin": 7,
+      "ageMax": 12,
+      "allAges": false,
+      "description": "A hands-on craft session making designs with Perler beads, with patterns and supplies provided.",
+      "blurb": "A hands-on craft session making designs with Perler beads, with patterns and supplies provided.",
+      "details": "Ages 7 to 12. Patterns and supplies provided. Cost and registration not stated.",
+      "costNote": "check with venue",
+      "dates": [
+        "2027-01-21"
+      ],
+      "startDate": "2027-01-21",
+      "endDate": "2027-01-21",
+      "dateLabel": "Thu, Jan 21, 2027",
+      "timeLabel": "5:15–6:15 PM",
+      "sourceName": "Irvington Public Library",
+      "sourceUrl": "https://irvingtonlibrary.libcal.com/event/18198531",
+      "sensoryNotes": [],
+      "occurrences": [
+        {
+          "date": "2027-01-21",
+          "url": "https://irvingtonlibrary.libcal.com/event/18198531"
+        }
+      ]
+    },
+    {
+      "id": "gpl-slime",
+      "title": "Smiles through Slimes for 2nd Grade and older",
+      "venue": "Greenburgh Public Library (Children's Program Room)",
+      "address": "check with venue",
+      "town": "Greenburgh",
+      "area": "central",
+      "areaLabel": "Central Westchester",
+      "category": "library",
+      "ages": "2nd grade and older",
+      "ageMin": 7,
+      "ageMax": 17,
+      "allAges": false,
+      "description": "A hands-on workshop where kids make their own slime to take home and learn the science behind it, plus assemble slime kits to donate to pediatric patients at local children's hospitals.",
+      "blurb": "A hands-on workshop where kids make their own slime to take home and learn the science behind it, plus assemble slime kits to donate to pediatric patients at local children's ho...",
+      "details": "2nd grade and older. Cost not stated; online registration not enabled on the listing.",
+      "costNote": "check with venue",
+      "dates": [
+        "2027-01-23"
+      ],
+      "startDate": "2027-01-23",
+      "endDate": "2027-01-23",
+      "dateLabel": "Sat, Jan 23, 2027",
+      "timeLabel": "2:30–3:30 PM",
+      "sourceName": "Greenburgh Public Library",
+      "sourceUrl": "https://greenburghlibrary.libcal.com/event/18093998",
+      "sensoryNotes": [],
+      "occurrences": [
+        {
+          "date": "2027-01-23",
+          "url": "https://greenburghlibrary.libcal.com/event/18093998"
+        }
+      ]
+    },
+    {
+      "id": "wcm-kids-countdown",
+      "title": "Kid's Countdown: The Ultimate Daytime End of Year Bash (2 sessions)",
+      "venue": "Westchester Children's Museum",
+      "address": "check with venue",
+      "town": "Rye",
+      "area": "southern",
+      "areaLabel": "Southern Westchester",
+      "category": "museum",
+      "ages": "check with venue",
+      "ageMin": null,
+      "ageMax": null,
+      "allAges": false,
+      "description": "A daytime New Year's celebration with a DJ dance party, cupcake decorating, crafts that include making noisemakers, and a confetti countdown. Session times: check with venue.",
+      "blurb": "A daytime New Year's celebration with a DJ dance party, cupcake decorating, crafts that include making noisemakers, and a confetti countdown.",
+      "details": "Advance registration required. $20 members, $25 non-members; children under 1 enter free. Limited spots per session.",
+      "costNote": "$20 members, $25 non-members; children under 1 enter free.",
+      "dates": [
+        "2026-12-31"
+      ],
+      "startDate": "2026-12-31",
+      "endDate": "2026-12-31",
+      "dateLabel": "Thu, Dec 31, 2026",
+      "timeLabel": "check with venue",
+      "sourceName": "Westchester Children's Museum",
+      "sourceUrl": "https://www.discoverwcm.org/new-events/2026/kids-countdown",
+      "sensoryNotes": [],
+      "occurrences": [
+        {
+          "date": "2026-12-31",
+          "url": "https://www.discoverwcm.org/new-events/2026/kids-countdown"
+        }
+      ]
+    },
+    {
+      "id": "teatown-holidaze",
+      "title": "Holidaze Mini-Camp (Grades Pre-K – 5)",
+      "venue": "Teatown Lake Reservation",
+      "address": "check with venue",
+      "town": "Ossining",
+      "area": "northern",
+      "areaLabel": "Northern Westchester",
+      "category": "nature",
+      "ages": "Grades Pre-K to 5",
+      "ageMin": 4,
+      "ageMax": 11,
+      "allAges": false,
+      "description": "A four-day winter break camp exploring winter habitats, playing games, and making crafts. Many activities take place outside.",
+      "blurb": "A four-day winter break camp exploring winter habitats, playing games, and making crafts.",
+      "details": "Full-session registration only. Froglets: members $240, non-members $260. Grades 1–5: members $440, non-members $460.",
+      "costNote": "Froglets: members $240, non-members $260. Grades 1–5: members $440, non-members $460.",
+      "dates": [
+        "2026-12-28",
+        "2026-12-29",
+        "2026-12-30",
+        "2026-12-31"
+      ],
+      "startDate": "2026-12-28",
+      "endDate": "2026-12-31",
+      "dateLabel": "Mon, Dec 28 – Thu, Dec 31, 2026",
+      "timeLabel": "Froglets (Pre-K and K) 9:00 AM–noon; Owlets and Rangers (grades 1–5) 9:00 AM–3:00 PM",
+      "sourceName": "Teatown Lake Reservation",
+      "sourceUrl": "https://www.teatown.org/events/holidaze-mini-camp-grades-pre-k-5/",
+      "sensoryNotes": [],
+      "occurrences": [
+        {
+          "date": "2026-12-28",
+          "url": "https://www.teatown.org/events/holidaze-mini-camp-grades-pre-k-5/"
+        },
+        {
+          "date": "2026-12-29",
+          "url": "https://www.teatown.org/events/holidaze-mini-camp-grades-pre-k-5/"
+        },
+        {
+          "date": "2026-12-30",
+          "url": "https://www.teatown.org/events/holidaze-mini-camp-grades-pre-k-5/"
+        },
+        {
+          "date": "2026-12-31",
+          "url": "https://www.teatown.org/events/holidaze-mini-camp-grades-pre-k-5/"
+        }
+      ]
+    },
+    {
+      "id": "wcparks-2027-01-05-littles-at-lasdon",
+      "title": "Littles at Lasdon: Stay and Play with the Birds in the Big House",
+      "venue": "Lasdon Public Gardens",
+      "address": "check with venue",
+      "town": "Katonah",
+      "area": "northern",
+      "areaLabel": "Northern Westchester",
+      "category": "nature",
+      "ages": "18 months to 4 years",
+      "ageMin": 1,
+      "ageMax": 4,
+      "allAges": false,
+      "description": "An indoor FeederWatch program for little ones and their caregivers, meeting in the living room of the Lasdon house.",
+      "blurb": "An indoor FeederWatch program for little ones and their caregivers, meeting in the living room of the Lasdon house.",
+      "details": "Listing cost: $5. Ages 18 months-4 years and their caregivers. Registration not stated in the API description.",
+      "costNote": "Listing cost: $5.",
+      "dates": [
+        "2027-01-05",
+        "2027-01-12",
+        "2027-01-19",
+        "2027-01-26"
+      ],
+      "startDate": "2027-01-05",
+      "endDate": "2027-01-26",
+      "dateLabel": "Tuesdays Jan 5, 12, 19, 26, 2027",
+      "timeLabel": "10:00–11:30 AM",
+      "sourceName": "Lasdon Public Gardens",
+      "sourceUrl": "https://parksevents.westchestercountyny.gov/event/littles-at-lasdon-stay-and-play-with-the-birds-in-the-big-house/2027-01-05/",
+      "sensoryNotes": [],
+      "occurrences": [
+        {
+          "date": "2027-01-05",
+          "url": "https://parksevents.westchestercountyny.gov/event/littles-at-lasdon-stay-and-play-with-the-birds-in-the-big-house/2027-01-05/"
+        },
+        {
+          "date": "2027-01-12",
+          "url": "https://parksevents.westchestercountyny.gov/event/littles-at-lasdon-stay-and-play-with-the-birds-in-the-big-house/2027-01-12/"
+        },
+        {
+          "date": "2027-01-19",
+          "url": "https://parksevents.westchestercountyny.gov/event/littles-at-lasdon-stay-and-play-with-the-birds-in-the-big-house/2027-01-19/"
+        },
+        {
+          "date": "2027-01-26",
+          "url": "https://parksevents.westchestercountyny.gov/event/littles-at-lasdon-stay-and-play-with-the-birds-in-the-big-house/2027-01-26/"
+        }
+      ]
+    },
+    {
+      "id": "wcparks-2027-01-07-farm-to-fable",
+      "title": "Farm-to-Fable",
+      "venue": "Hilltop Hanover Farm",
+      "address": "check with venue",
+      "town": "Yorktown Heights",
+      "area": "northern",
+      "areaLabel": "Northern Westchester",
+      "category": "nature",
+      "ages": "Ages 3 to 6",
+      "ageMin": 3,
+      "ageMax": 6,
+      "allAges": false,
+      "description": "Storytelling combined with hands-on activities on the farm for little ones.",
+      "blurb": "Storytelling combined with hands-on activities on the farm for little ones.",
+      "details": "Ages 3-6. Registration required online. Listing says: \"you can pay what you want.\" Cost field is blank.",
+      "costNote": "The listing says you can pay what you want.",
+      "dates": [
+        "2027-01-07",
+        "2027-01-10",
+        "2027-01-14",
+        "2027-01-17",
+        "2027-01-21",
+        "2027-01-24",
+        "2027-01-28",
+        "2027-01-31",
+        "2027-02-04",
+        "2027-02-07",
+        "2027-02-11",
+        "2027-02-18",
+        "2027-02-21",
+        "2027-02-25",
+        "2027-02-28"
+      ],
+      "startDate": "2027-01-07",
+      "endDate": "2027-02-28",
+      "dateLabel": "15 sessions, Jan 7 – Feb 28, 2027 (see occurrences)",
+      "timeLabel": "10:00–11:00 AM",
+      "sourceName": "Hilltop Hanover Farm",
+      "sourceUrl": "https://parksevents.westchestercountyny.gov/event/farm-to-fable-7/2027-01-07/",
+      "sensoryNotes": [],
+      "occurrences": [
+        {
+          "date": "2027-01-07",
+          "url": "https://parksevents.westchestercountyny.gov/event/farm-to-fable-7/2027-01-07/"
+        },
+        {
+          "date": "2027-01-10",
+          "url": "https://parksevents.westchestercountyny.gov/event/farm-to-fable-7/2027-01-10/"
+        },
+        {
+          "date": "2027-01-14",
+          "url": "https://parksevents.westchestercountyny.gov/event/farm-to-fable-7/2027-01-14/"
+        },
+        {
+          "date": "2027-01-17",
+          "url": "https://parksevents.westchestercountyny.gov/event/farm-to-fable-7/2027-01-17/"
+        },
+        {
+          "date": "2027-01-21",
+          "url": "https://parksevents.westchestercountyny.gov/event/farm-to-fable-7/2027-01-21/"
+        },
+        {
+          "date": "2027-01-24",
+          "url": "https://parksevents.westchestercountyny.gov/event/farm-to-fable-7/2027-01-24/"
+        },
+        {
+          "date": "2027-01-28",
+          "url": "https://parksevents.westchestercountyny.gov/event/farm-to-fable-7/2027-01-28/"
+        },
+        {
+          "date": "2027-01-31",
+          "url": "https://parksevents.westchestercountyny.gov/event/farm-to-fable-7/2027-01-31/"
+        },
+        {
+          "date": "2027-02-04",
+          "url": "https://parksevents.westchestercountyny.gov/event/farm-to-fable-7/2027-02-04/"
+        },
+        {
+          "date": "2027-02-07",
+          "url": "https://parksevents.westchestercountyny.gov/event/farm-to-fable-7/2027-02-07/"
+        },
+        {
+          "date": "2027-02-11",
+          "url": "https://parksevents.westchestercountyny.gov/event/farm-to-fable-7/2027-02-11/"
+        },
+        {
+          "date": "2027-02-18",
+          "url": "https://parksevents.westchestercountyny.gov/event/farm-to-fable-7/2027-02-18/"
+        },
+        {
+          "date": "2027-02-21",
+          "url": "https://parksevents.westchestercountyny.gov/event/farm-to-fable-7/2027-02-21/"
+        },
+        {
+          "date": "2027-02-25",
+          "url": "https://parksevents.westchestercountyny.gov/event/farm-to-fable-7/2027-02-25/"
+        },
+        {
+          "date": "2027-02-28",
+          "url": "https://parksevents.westchestercountyny.gov/event/farm-to-fable-7/2027-02-28/"
+        }
+      ]
+    },
+    {
+      "id": "wcparks-2027-01-12-little-explorers",
+      "title": "Little Explorers",
+      "venue": "Alfred B. DelBello Muscoot Farm",
+      "address": "check with venue",
+      "town": "Katonah",
+      "area": "northern",
+      "areaLabel": "Northern Westchester",
+      "category": "nature",
+      "ages": "Ages 3 to 5",
+      "ageMin": 3,
+      "ageMax": 5,
+      "allAges": false,
+      "description": "A morning of stories, crafts, animal and nature activities for 3-5 year-olds.",
+      "blurb": "A morning of stories, crafts, animal and nature activities for 3-5 year-olds.",
+      "details": "Listing cost: $10 per child and caregiver. Pre-registration required at www.muscootfarm.org. Not suitable for children under 3.",
+      "costNote": "Listing cost: $10 per child and caregiver.",
+      "dates": [
+        "2027-01-12",
+        "2027-01-19",
+        "2027-01-26",
+        "2027-02-09",
+        "2027-02-23"
+      ],
+      "startDate": "2027-01-12",
+      "endDate": "2027-02-23",
+      "dateLabel": "Jan 12, 19, 26; Feb 9, 23, 2027",
+      "timeLabel": "9:30–10:30 AM",
+      "sourceName": "Alfred B. DelBello Muscoot Farm",
+      "sourceUrl": "https://parksevents.westchestercountyny.gov/event/little-explorers-7/2027-01-12/",
+      "sensoryNotes": [],
+      "occurrences": [
+        {
+          "date": "2027-01-12",
+          "url": "https://parksevents.westchestercountyny.gov/event/little-explorers-7/2027-01-12/"
+        },
+        {
+          "date": "2027-01-19",
+          "url": "https://parksevents.westchestercountyny.gov/event/little-explorers-7/2027-01-19/"
+        },
+        {
+          "date": "2027-01-26",
+          "url": "https://parksevents.westchestercountyny.gov/event/little-explorers-7/2027-01-26/"
+        },
+        {
+          "date": "2027-02-09",
+          "url": "https://parksevents.westchestercountyny.gov/event/little-explorers-7/2027-02-09/"
+        },
+        {
+          "date": "2027-02-23",
+          "url": "https://parksevents.westchestercountyny.gov/event/little-explorers-7/2027-02-23/"
+        }
+      ]
+    },
+    {
+      "id": "wcparks-2027-01-02-morning-farm-chores-for-kids",
+      "title": "Morning Farm Chores: For Kids",
+      "venue": "Alfred B. DelBello Muscoot Farm",
+      "address": "check with venue",
+      "town": "Katonah",
+      "area": "northern",
+      "areaLabel": "Northern Westchester",
+      "category": "nature",
+      "ages": "Ages 6 to 14",
+      "ageMin": 6,
+      "ageMax": 14,
+      "allAges": false,
+      "description": "Children feed, clean, and care for the farm animals with staff.",
+      "blurb": "Children feed, clean, and care for the farm animals with staff.",
+      "details": "Listing cost: $25 for a child with an adult. Pre-registration required. Children ages 6-14; one adult required to stay.",
+      "costNote": "Listing cost: $25 for a child with an adult.",
+      "dates": [
+        "2027-01-02",
+        "2027-02-06"
+      ],
+      "startDate": "2027-01-02",
+      "endDate": "2027-02-06",
+      "dateLabel": "Sat, Jan 2 and Sat, Feb 6, 2027",
+      "timeLabel": "8:30–9:30 AM",
+      "sourceName": "Alfred B. DelBello Muscoot Farm",
+      "sourceUrl": "https://parksevents.westchestercountyny.gov/event/morning-farm-chores-for-kids-7/2027-01-02/",
+      "sensoryNotes": [],
+      "occurrences": [
+        {
+          "date": "2027-01-02",
+          "url": "https://parksevents.westchestercountyny.gov/event/morning-farm-chores-for-kids-7/2027-01-02/"
+        },
+        {
+          "date": "2027-02-06",
+          "url": "https://parksevents.westchestercountyny.gov/event/morning-farm-chores-for-kids-7/2027-02-06/"
+        }
+      ]
+    },
+    {
+      "id": "wcparks-2027-02-16-winter-camp",
+      "title": "Winter Camp",
+      "venue": "Alfred B. DelBello Muscoot Farm",
+      "address": "check with venue",
+      "town": "Katonah",
+      "area": "northern",
+      "areaLabel": "Northern Westchester",
+      "category": "nature",
+      "ages": "Ages 9 to 12",
+      "ageMin": 9,
+      "ageMax": 12,
+      "allAges": false,
+      "description": "A winter farm camp with hiking, cooking, maple sugaring, and other hands-on activities.",
+      "blurb": "A winter farm camp with hiking, cooking, maple sugaring, and other hands-on activities.",
+      "details": "Ages 9-12. Per day or week-long; registration required. Tuition $75 per day or $250 for the week.",
+      "costNote": "Tuition $75 per day or $250 for the week.",
+      "dates": [
+        "2027-02-16",
+        "2027-02-17",
+        "2027-02-18",
+        "2027-02-19"
+      ],
+      "startDate": "2027-02-16",
+      "endDate": "2027-02-19",
+      "dateLabel": "Tue, Feb 16 – Fri, Feb 19, 2027",
+      "timeLabel": "9:00 AM–3:00 PM",
+      "sourceName": "Alfred B. DelBello Muscoot Farm",
+      "sourceUrl": "https://parksevents.westchestercountyny.gov/event/winter-camp/",
+      "sensoryNotes": [],
+      "occurrences": [
+        {
+          "date": "2027-02-16",
+          "url": "https://parksevents.westchestercountyny.gov/event/winter-camp/"
+        },
+        {
+          "date": "2027-02-17",
+          "url": "https://parksevents.westchestercountyny.gov/event/winter-camp/"
+        },
+        {
+          "date": "2027-02-18",
+          "url": "https://parksevents.westchestercountyny.gov/event/winter-camp/"
+        },
+        {
+          "date": "2027-02-19",
+          "url": "https://parksevents.westchestercountyny.gov/event/winter-camp/"
+        }
+      ]
+    },
+    {
+      "id": "wcparks-2027-01-23-national-bird-day-celebration",
+      "title": "National Bird Day Celebration",
+      "venue": "Cranberry Lake Preserve",
+      "address": "check with venue",
+      "town": "West Harrison",
+      "area": "central",
+      "areaLabel": "Central Westchester",
+      "category": "nature",
+      "ages": "check with venue",
+      "ageMin": null,
+      "ageMax": null,
+      "allAges": false,
+      "description": "A drop-in nature center program with bird-friendly crafts, feeder watching, and a self-guided hike.",
+      "blurb": "A drop-in nature center program with bird-friendly crafts, feeder watching, and a self-guided hike.",
+      "details": "Drop-in. Cost not stated on the listing.",
+      "costNote": "check with venue",
+      "dates": [
+        "2027-01-23"
+      ],
+      "startDate": "2027-01-23",
+      "endDate": "2027-01-23",
+      "dateLabel": "Sat, Jan 23, 2027",
+      "timeLabel": "11:00 AM–1:00 PM",
+      "sourceName": "Cranberry Lake Preserve",
+      "sourceUrl": "https://parksevents.westchestercountyny.gov/event/national-bird-day-celebration/",
+      "sensoryNotes": [],
+      "occurrences": [
+        {
+          "date": "2027-01-23",
+          "url": "https://parksevents.westchestercountyny.gov/event/national-bird-day-celebration/"
+        }
+      ]
+    },
+    {
+      "id": "wcparks-2027-02-20-family-tapping-experience",
+      "title": "Family Tapping Experience",
+      "venue": "Trailside Nature Museum at Ward Pound Ridge Reservation",
+      "address": "check with venue",
+      "town": "Pound Ridge",
+      "area": "northern",
+      "areaLabel": "Northern Westchester",
+      "category": "nature",
+      "ages": "check with venue",
+      "ageMin": null,
+      "ageMax": null,
+      "allAges": false,
+      "description": "A family tree-tapping session to learn how sap is collected for maple syrup.",
+      "blurb": "A family tree-tapping session to learn how sap is collected for maple syrup.",
+      "details": "Listing cost: $25 per family of four. Registration required. Each family gets a half hour time slot within 10:00 AM-2:00 PM.",
+      "costNote": "Listing cost: $25 per family of four.",
+      "dates": [
+        "2027-02-20"
+      ],
+      "startDate": "2027-02-20",
+      "endDate": "2027-02-20",
+      "dateLabel": "Sat, Feb 20, 2027",
+      "timeLabel": "10:00 AM–2:00 PM",
+      "sourceName": "Trailside Nature Museum at Ward Pound Ridge Reservation",
+      "sourceUrl": "https://parksevents.westchestercountyny.gov/event/family-tapping-experience-2/",
+      "sensoryNotes": [],
+      "occurrences": [
+        {
+          "date": "2027-02-20",
+          "url": "https://parksevents.westchestercountyny.gov/event/family-tapping-experience-2/"
+        }
+      ]
+    },
+    {
+      "id": "wcparks-2027-01-30-nature-journaling",
+      "title": "Nature Journaling at Croton Point Park",
+      "venue": "Croton Point Park",
+      "address": "check with venue",
+      "town": "Croton-on-Hudson",
+      "area": "northern",
+      "areaLabel": "Northern Westchester",
+      "category": "nature",
+      "ages": "Ages 8 to 13, families encouraged",
+      "ageMin": 0,
+      "ageMax": 17,
+      "allAges": true,
+      "description": "Nature journaling with bark and leaf rubbings, drawing, and listening outdoors.",
+      "blurb": "Nature journaling with bark and leaf rubbings, drawing, and listening outdoors.",
+      "details": "Listing cost: Free. Aimed towards ages 8-13, families encouraged, all welcome.",
+      "costNote": "The listing says this event is free.",
+      "dates": [
+        "2027-01-30",
+        "2027-02-27"
+      ],
+      "startDate": "2027-01-30",
+      "endDate": "2027-02-27",
+      "dateLabel": "Sat, Jan 30 and Sat, Feb 27, 2027",
+      "timeLabel": "11:00 AM–12:30 PM",
+      "sourceName": "Croton Point Park",
+      "sourceUrl": "https://parksevents.westchestercountyny.gov/event/nature-journaling-at-croton-point-park/2027-01-30/",
+      "sensoryNotes": [],
+      "occurrences": [
+        {
+          "date": "2027-01-30",
+          "url": "https://parksevents.westchestercountyny.gov/event/nature-journaling-at-croton-point-park/2027-01-30/"
+        },
+        {
+          "date": "2027-02-27",
+          "url": "https://parksevents.westchestercountyny.gov/event/nature-journaling-at-croton-point-park/2027-02-27/"
+        }
+      ]
+    },
+    {
+      "id": "wcparks-2027-02-02-groundhog-day",
+      "title": "Groundhog Day at Muscoot Farm",
+      "venue": "Alfred B. DelBello Muscoot Farm",
+      "address": "check with venue",
+      "town": "Katonah",
+      "area": "northern",
+      "areaLabel": "Northern Westchester",
+      "category": "nature",
+      "ages": "check with venue",
+      "ageMin": null,
+      "ageMax": null,
+      "allAges": false,
+      "description": "A visit to see whether the farm's weather-predicting chicken has laid an egg, followed by treats and activities.",
+      "blurb": "A visit to see whether the farm's weather-predicting chicken has laid an egg, followed by treats and activities.",
+      "details": "Listing cost: Free.",
+      "costNote": "The listing says this event is free.",
+      "dates": [
+        "2027-02-02"
+      ],
+      "startDate": "2027-02-02",
+      "endDate": "2027-02-02",
+      "dateLabel": "Tue, Feb 2, 2027",
+      "timeLabel": "10:00–11:00 AM",
+      "sourceName": "Alfred B. DelBello Muscoot Farm",
+      "sourceUrl": "https://parksevents.westchestercountyny.gov/event/groundhog-day-at-muscoot-farm-2/",
+      "sensoryNotes": [],
+      "occurrences": [
+        {
+          "date": "2027-02-02",
+          "url": "https://parksevents.westchestercountyny.gov/event/groundhog-day-at-muscoot-farm-2/"
+        }
+      ]
+    },
+    {
+      "id": "wcparks-2027-02-06-valentines-card-making",
+      "title": "Muscoot Farm’s Valentine’s Day Card Making",
+      "venue": "Alfred B. DelBello Muscoot Farm",
+      "address": "check with venue",
+      "town": "Katonah",
+      "area": "northern",
+      "areaLabel": "Northern Westchester",
+      "category": "nature",
+      "ages": "All ages",
+      "ageMin": 0,
+      "ageMax": 17,
+      "allAges": true,
+      "description": "Drop-in card making: write a Valentine to any of the farm animals.",
+      "blurb": "Drop-in card making: write a Valentine to any of the farm animals.",
+      "details": "Listing says: \"This program is free for all ages, come while supplies last\". Drop-in window 12:00-3:00 PM.",
+      "costNote": "The listing says this event is free.",
+      "dates": [
+        "2027-02-06",
+        "2027-02-07"
+      ],
+      "startDate": "2027-02-06",
+      "endDate": "2027-02-07",
+      "dateLabel": "Sat, Feb 6 and Sun, Feb 7, 2027",
+      "timeLabel": "12:00–3:00 PM",
+      "sourceName": "Alfred B. DelBello Muscoot Farm",
+      "sourceUrl": "https://parksevents.westchestercountyny.gov/event/muscoot-farms-valentines-day-card-making/2027-02-06/",
+      "sensoryNotes": [],
+      "occurrences": [
+        {
+          "date": "2027-02-06",
+          "url": "https://parksevents.westchestercountyny.gov/event/muscoot-farms-valentines-day-card-making/2027-02-06/"
+        },
+        {
+          "date": "2027-02-07",
+          "url": "https://parksevents.westchestercountyny.gov/event/muscoot-farms-valentines-day-card-making/2027-02-07/"
+        }
+      ]
+    },
+    {
+      "id": "wcparks-2027-02-13-we-luv-chocolate",
+      "title": "We LUV Chocolate for Valentine’s Day",
+      "venue": "Lasdon Public Gardens",
+      "address": "check with venue",
+      "town": "Katonah",
+      "area": "northern",
+      "areaLabel": "Northern Westchester",
+      "category": "nature",
+      "ages": "Ages 6 and up",
+      "ageMin": 6,
+      "ageMax": 17,
+      "allAges": false,
+      "description": "Children make chocolate bark, truffles, cookies, and other chocolate goodies.",
+      "blurb": "Children make chocolate bark, truffles, cookies, and other chocolate goodies.",
+      "details": "Listing cost: $8. Children 6 years old and up. Advance registration required.",
+      "costNote": "Listing cost: $8.",
+      "dates": [
+        "2027-02-13"
+      ],
+      "startDate": "2027-02-13",
+      "endDate": "2027-02-13",
+      "dateLabel": "Sat, Feb 13, 2027",
+      "timeLabel": "11:00 AM–1:00 PM",
+      "sourceName": "Lasdon Public Gardens",
+      "sourceUrl": "https://parksevents.westchestercountyny.gov/event/we-luv-chocolate-for-valentines-day/",
+      "sensoryNotes": [],
+      "occurrences": [
+        {
+          "date": "2027-02-13",
+          "url": "https://parksevents.westchestercountyny.gov/event/we-luv-chocolate-for-valentines-day/"
+        }
+      ]
+    },
+    {
+      "id": "wcparks-2027-02-17-wwii-bake-and-craft",
+      "title": "WW II Military Bake and Craft",
+      "venue": "Lasdon Public Gardens",
+      "address": "check with venue",
+      "town": "Katonah",
+      "area": "northern",
+      "areaLabel": "Northern Westchester",
+      "category": "nature",
+      "ages": "Ages 6 and up",
+      "ageMin": 6,
+      "ageMax": 17,
+      "allAges": false,
+      "description": "Children bake cookies from a WW II recipe, sew a pouch, and see authentic WW II uniforms in the Veterans Museum.",
+      "blurb": "Children bake cookies from a WW II recipe, sew a pouch, and see authentic WW II uniforms in the Veterans Museum.",
+      "details": "Listing cost: $5. Children 6 years old and up. Advance registration required. Limited space.",
+      "costNote": "Listing cost: $5.",
+      "dates": [
+        "2027-02-17"
+      ],
+      "startDate": "2027-02-17",
+      "endDate": "2027-02-17",
+      "dateLabel": "Wed, Feb 17, 2027",
+      "timeLabel": "11:00 AM–1:00 PM",
+      "sourceName": "Lasdon Public Gardens",
+      "sourceUrl": "https://parksevents.westchestercountyny.gov/event/ww-ii-military-bake-and-craft/",
+      "sensoryNotes": [],
+      "occurrences": [
+        {
+          "date": "2027-02-17",
+          "url": "https://parksevents.westchestercountyny.gov/event/ww-ii-military-bake-and-craft/"
+        }
+      ]
+    },
+    {
+      "id": "wcparks-2027-02-06-maple-tapping-workshop",
+      "title": "Maple Tapping Hands-on Workshop",
+      "venue": "Lenoir Preserve",
+      "address": "check with venue",
+      "town": "Yonkers",
+      "area": "southern",
+      "areaLabel": "Southern Westchester",
+      "category": "nature",
+      "ages": "check with venue",
+      "ageMin": null,
+      "ageMax": null,
+      "allAges": false,
+      "description": "Families and friend groups learn how maple trees are tapped, in 30-minute outdoor sessions.",
+      "blurb": "Families and friend groups learn how maple trees are tapped, in 30-minute outdoor sessions.",
+      "details": "Listing cost: $12 per person per 30-minute session. By reservation only. Maximum of eight people per session. Held entirely outdoors.",
+      "costNote": "Listing cost: $12 per person per 30-minute session.",
+      "dates": [
+        "2027-02-06",
+        "2027-02-13"
+      ],
+      "startDate": "2027-02-06",
+      "endDate": "2027-02-13",
+      "dateLabel": "Sat, Feb 6 and Sat, Feb 13, 2027",
+      "timeLabel": "10:00 AM–3:00 PM",
+      "sourceName": "Lenoir Preserve",
+      "sourceUrl": "https://parksevents.westchestercountyny.gov/event/maple-tapping-hands-on-workshop/2027-02-06/",
+      "sensoryNotes": [],
+      "occurrences": [
+        {
+          "date": "2027-02-06",
+          "url": "https://parksevents.westchestercountyny.gov/event/maple-tapping-hands-on-workshop/2027-02-06/"
+        },
+        {
+          "date": "2027-02-13",
+          "url": "https://parksevents.westchestercountyny.gov/event/maple-tapping-hands-on-workshop/2027-02-13/"
+        }
+      ]
+    },
+    {
+      "id": "wcparks-2027-02-06-tea-with-the-animals",
+      "title": "Tea with the Animals",
+      "venue": "Hilltop Hanover Farm",
+      "address": "check with venue",
+      "town": "Yorktown Heights",
+      "area": "northern",
+      "areaLabel": "Northern Westchester",
+      "category": "nature",
+      "ages": "Ages 6 and up",
+      "ageMin": 6,
+      "ageMax": 17,
+      "allAges": false,
+      "description": "A tea party where participants meet the farm animals and make treats for people and animals.",
+      "blurb": "A tea party where participants meet the farm animals and make treats for people and animals.",
+      "details": "Listing cost: $15 program fee. Pre-registration required. Adults and children 6+ welcome.",
+      "costNote": "Listing cost: $15 program fee.",
+      "dates": [
+        "2027-02-06"
+      ],
+      "startDate": "2027-02-06",
+      "endDate": "2027-02-06",
+      "dateLabel": "Sat, Feb 6, 2027",
+      "timeLabel": "10:00–11:30 AM",
+      "sourceName": "Hilltop Hanover Farm",
+      "sourceUrl": "https://parksevents.westchestercountyny.gov/event/tea-with-the-animals-7/2027-02-06/",
+      "sensoryNotes": [],
+      "occurrences": [
+        {
+          "date": "2027-02-06",
+          "url": "https://parksevents.westchestercountyny.gov/event/tea-with-the-animals-7/2027-02-06/"
+        }
+      ]
+    },
+    {
+      "id": "wcparks-2027-01-18-family-cooking-class",
+      "title": "Family Cooking Class with Fiddleheads Cooking Studio",
+      "venue": "Hilltop Hanover Farm",
+      "address": "check with venue",
+      "town": "Yorktown Heights",
+      "area": "northern",
+      "areaLabel": "Northern Westchester",
+      "category": "nature",
+      "ages": "Ages 3 to 18",
+      "ageMin": 3,
+      "ageMax": 17,
+      "allAges": false,
+      "description": "A family cooking class where children cook two dishes from start to finish.",
+      "blurb": "A family cooking class where children cook two dishes from start to finish.",
+      "details": "Listing cost: $45 per participant, adults and children alike. Children ages 3-18. An adult is required for children 5 and under. Registration handled by Fiddleheads Cooking Studio.",
+      "costNote": "Listing cost: $45 per participant, adults and children alike.",
+      "dates": [
+        "2027-01-18"
+      ],
+      "startDate": "2027-01-18",
+      "endDate": "2027-01-18",
+      "dateLabel": "Mon, Jan 18, 2027",
+      "timeLabel": "10:30 AM–12:00 PM",
+      "sourceName": "Hilltop Hanover Farm",
+      "sourceUrl": "https://parksevents.westchestercountyny.gov/event/family-cooking-class-with-fiddleheads-cooking-studio-3/",
+      "sensoryNotes": [],
+      "occurrences": [
+        {
+          "date": "2027-01-18",
+          "url": "https://parksevents.westchestercountyny.gov/event/family-cooking-class-with-fiddleheads-cooking-studio-3/"
+        }
+      ]
+    },
+    {
+      "id": "wcparks-2027-01-16-animal-interactions",
+      "title": "Animal Interactions",
+      "venue": "Alfred B. DelBello Muscoot Farm",
+      "address": "check with venue",
+      "town": "Katonah",
+      "area": "northern",
+      "areaLabel": "Northern Westchester",
+      "category": "nature",
+      "ages": "Ages 8 and up",
+      "ageMin": 8,
+      "ageMax": 17,
+      "allAges": false,
+      "description": "Participants enter a farm enclosure to see, touch, and learn about an animal.",
+      "blurb": "Participants enter a farm enclosure to see, touch, and learn about an animal.",
+      "details": "Listing cost: $25 per person. Ages 8+; pre-registration required; one adult required to stay if under 18.",
+      "costNote": "Listing cost: $25 per person.",
+      "dates": [
+        "2027-01-16",
+        "2027-02-20"
+      ],
+      "startDate": "2027-01-16",
+      "endDate": "2027-02-20",
+      "dateLabel": "Sat, Jan 16 and Sat, Feb 20, 2027",
+      "timeLabel": "9:00–10:00 AM",
+      "sourceName": "Alfred B. DelBello Muscoot Farm",
+      "sourceUrl": "https://parksevents.westchestercountyny.gov/event/animal-interactions-6/2027-01-16/",
+      "sensoryNotes": [],
+      "occurrences": [
+        {
+          "date": "2027-01-16",
+          "url": "https://parksevents.westchestercountyny.gov/event/animal-interactions-6/2027-01-16/"
+        },
+        {
+          "date": "2027-02-20",
+          "url": "https://parksevents.westchestercountyny.gov/event/animal-interactions-6/2027-02-20/"
+        }
+      ]
+    },
+    {
+      "id": "wcparks-2027-01-08-owl-prowl",
+      "title": "Owl Prowl",
+      "venue": "Alfred B. DelBello Muscoot Farm",
+      "address": "check with venue",
+      "town": "Katonah",
+      "area": "northern",
+      "areaLabel": "Northern Westchester",
+      "category": "nature",
+      "ages": "Ages 6 and up",
+      "ageMin": 6,
+      "ageMax": 17,
+      "allAges": false,
+      "description": "A short talk and night walk on farm roads to listen and look for owls.",
+      "blurb": "A short talk and night walk on farm roads to listen and look for owls.",
+      "details": "Listing cost: Free. Adults and children 6 years and older. Space limited; registration required.",
+      "costNote": "The listing says this event is free.",
+      "dates": [
+        "2027-01-08"
+      ],
+      "startDate": "2027-01-08",
+      "endDate": "2027-01-08",
+      "dateLabel": "Fri, Jan 8, 2027",
+      "timeLabel": "7:00–8:30 PM",
+      "sourceName": "Alfred B. DelBello Muscoot Farm",
+      "sourceUrl": "https://parksevents.westchestercountyny.gov/event/owl-prowl-4/",
+      "sensoryNotes": [],
+      "occurrences": [
+        {
+          "date": "2027-01-08",
+          "url": "https://parksevents.westchestercountyny.gov/event/owl-prowl-4/"
+        }
+      ]
+    },
+    {
+      "id": "teatown-2027-01-10-environmental-art-eager-for-eagles-for-families",
+      "title": "Environmental Art: Eager for Eagles (for families)",
+      "venue": "Teatown Lake Reservation",
+      "address": "check with venue",
+      "town": "Ossining",
+      "area": "northern",
+      "areaLabel": "Northern Westchester",
+      "category": "nature",
+      "ages": "check with venue",
+      "ageMin": null,
+      "ageMax": null,
+      "allAges": false,
+      "description": "A family program with a story about eagles, a craft, and a nature-based activity.",
+      "blurb": "A family program with a story about eagles, a craft, and a nature-based activity.",
+      "details": "Registration listed. Cost not stated on the listing. Listing says: \"No more than five family members/family\".",
+      "costNote": "check with venue",
+      "dates": [
+        "2027-01-10"
+      ],
+      "startDate": "2027-01-10",
+      "endDate": "2027-01-10",
+      "dateLabel": "Sun, Jan 10, 2027",
+      "timeLabel": "1:00 PM–2:00 PM",
+      "sourceName": "Teatown Lake Reservation",
+      "sourceUrl": "https://www.teatown.org/events/environmental-art-eager-for-eagles-for-families/",
+      "sensoryNotes": [],
+      "occurrences": [
+        {
+          "date": "2027-01-10",
+          "url": "https://www.teatown.org/events/environmental-art-eager-for-eagles-for-families/"
+        }
+      ]
+    },
+    {
+      "id": "teatown-2027-02-06-hudson-river-eaglefest",
+      "title": "Teatown Hudson River EagleFest 2027",
+      "venue": "Croton Point Park (Teatown event)",
+      "address": "check with venue",
+      "town": "Croton-on-Hudson",
+      "area": "northern",
+      "areaLabel": "Northern Westchester",
+      "category": "nature",
+      "ages": "check with venue",
+      "ageMin": null,
+      "ageMax": null,
+      "allAges": false,
+      "description": "A winter eagle festival with live bird-of-prey shows, viewing scopes, children's activities, food trucks, and environmental organizations, all in heated tents.",
+      "blurb": "A winter eagle festival with live bird-of-prey shows, viewing scopes, children's activities, food trucks, and environmental organizations, all in heated tents.",
+      "details": "Cost not stated on the listing. Bus tour tickets mentioned separately.",
+      "costNote": "check with venue",
+      "dates": [
+        "2027-02-06"
+      ],
+      "startDate": "2027-02-06",
+      "endDate": "2027-02-06",
+      "dateLabel": "Sat, Feb 6, 2027 (snow date Feb 13)",
+      "timeLabel": "9:00 AM–4:00 PM",
+      "sourceName": "Croton Point Park",
+      "sourceUrl": "https://www.teatown.org/events/eaglefest/",
+      "sensoryNotes": [],
+      "occurrences": [
+        {
+          "date": "2027-02-06",
+          "url": "https://www.teatown.org/events/eaglefest/"
+        }
+      ]
+    },
+    {
+      "id": "jbfc-2027-02-07-robin-hood-1973-sf-screening",
+      "title": "Robin Hood (1973)",
+      "venue": "Jacob Burns Film Center",
+      "address": "check with venue",
+      "town": "Pleasantville",
+      "area": "northern",
+      "areaLabel": "Northern Westchester",
+      "category": "film",
+      "ages": "check with venue",
+      "ageMin": null,
+      "ageMax": null,
+      "allAges": false,
+      "description": "Robin Hood (1973). Jacob Burns Film Center marks this showtime as a sensory-friendly screening.",
+      "blurb": "Robin Hood (1973).",
+      "details": "Tickets: $5 (members), $5 (nonmembers), $5 (children). Rated G.",
+      "costNote": "Tickets: $5 (members), $5 (nonmembers), $5 (children).",
+      "dates": [
+        "2027-02-07"
+      ],
+      "startDate": "2027-02-07",
+      "endDate": "2027-02-07",
+      "dateLabel": "Sun, Feb 7, 2027",
+      "timeLabel": "11:00 AM. End time: check with venue",
+      "sourceName": "Jacob Burns Film Center",
+      "sourceUrl": "https://burnsfilmcenter.org/booking/robin-hood-1973/",
+      "sensoryNotes": [
+        "Listed by Jacob Burns Film Center as a sensory-friendly screening.",
+        "Jacob Burns Film Center: \"SF / Sensory Friendly (showtime legend); Sunday, Feb 7 11:00 marked SF\"",
+        "Jacob Burns Film Center: \"The lights are turned up, the sound is turned down, open captions are projected onscreen, and there are no trailers or advertisements before the movie starts. The audience is encouraged to move around, talk, or make noise as needed\""
+      ],
+      "occurrences": [
+        {
+          "date": "2027-02-07",
+          "url": "https://burnsfilmcenter.org/booking/robin-hood-1973/"
+        }
+      ]
+    },
+    {
+      "id": "paramount-2027-02-28-curious-george-the-golden-meatball-sensory-friendly",
+      "title": "Curious George The Golden Meatball – A Sensory Friendly Performance",
+      "venue": "Paramount Hudson Valley Theater",
+      "address": "check with venue",
+      "town": "Peekskill",
+      "area": "northern",
+      "areaLabel": "Northern Westchester",
+      "category": "theater",
+      "ages": "check with venue",
+      "ageMin": null,
+      "ageMax": null,
+      "allAges": false,
+      "description": "A stage musical based on the Curious George books. The venue titles it 'A Sensory Friendly Performance'.",
+      "blurb": "A stage musical based on the Curious George books.",
+      "details": "Ticket price not stated on the event page. Venue note: no outside food or drink; backpacks and large bags not permitted; bag checks and security wanding upon entry.",
+      "costNote": "check with venue",
+      "dates": [
+        "2027-02-28"
+      ],
+      "startDate": "2027-02-28",
+      "endDate": "2027-02-28",
+      "dateLabel": "Sun, Feb 28, 2027",
+      "timeLabel": "3:00 PM. End time: check with venue",
+      "sourceName": "Paramount Hudson Valley Theater",
+      "sourceUrl": "https://paramounthudsonvalley.com/events/curious-george-the-golden-meatball/",
+      "sensoryNotes": [
+        "Listed by Paramount Hudson Valley Theater as a sensory-friendly event.",
+        "Paramount Hudson Valley Theater: \"a special sensory-friendly musical adventure the whole family will love\""
+      ],
+      "occurrences": [
+        {
+          "date": "2027-02-28",
+          "url": "https://paramounthudsonvalley.com/events/curious-george-the-golden-meatball/"
+        }
+      ]
+    },
+    {
+      "id": "scarsdale-2027-01-15-sensory-playtime",
+      "title": "Sensory Playtime (2 sessions)",
+      "venue": "Scarsdale Public Library (Children's Program Room)",
+      "address": "check with venue",
+      "town": "Scarsdale",
+      "area": "central",
+      "areaLabel": "Central Westchester",
+      "category": "library",
+      "ages": "18 months to 4 years",
+      "ageMin": 1,
+      "ageMax": 4,
+      "allAges": false,
+      "description": "A morning of hands-on sensory play for little ones with a parent or caregiver.",
+      "blurb": "A morning of hands-on sensory play for little ones with a parent or caregiver.",
+      "details": "Ages 18 months - 4 years with a parent/caregiver. Registration required, online only; each child registered separately; register for one session only. Valid Westchester Library Card needed for registration. As of Dec 31: 9:30 session 'Capacity has been reached. Additional registrants will be placed on the waitlist.'; 10:30 session 'Registration is closed because the event is full.' Cost not stated.",
+      "costNote": "check with venue",
+      "dates": [
+        "2027-01-15"
+      ],
+      "startDate": "2027-01-15",
+      "endDate": "2027-01-15",
+      "dateLabel": "Fri, Jan 15, 2027",
+      "timeLabel": "9:30–10:15 AM (second session 10:30–11:15 AM)",
+      "sourceName": "Scarsdale Public Library",
+      "sourceUrl": "https://www.scarsdalelibrary.org/event/sensory-playtime-173298",
+      "sensoryNotes": [
+        "Listed by Scarsdale Public Library as Sensory Playtime.",
+        "Scarsdale Public Library: \"Encourage exploration, problem-solving, curiosity, and creativity in your little one through sensory play.\""
+      ],
+      "occurrences": [
+        {
+          "date": "2027-01-15",
+          "url": "https://www.scarsdalelibrary.org/event/sensory-playtime-173298"
+        }
+      ]
+    },
+    {
+      "id": "scarsdale-2027-01-29-sensory-playtime",
+      "title": "Sensory Playtime (2 sessions)",
+      "venue": "Scarsdale Public Library (Children's Program Room)",
+      "address": "check with venue",
+      "town": "Scarsdale",
+      "area": "central",
+      "areaLabel": "Central Westchester",
+      "category": "library",
+      "ages": "18 months to 4 years",
+      "ageMin": 1,
+      "ageMax": 4,
+      "allAges": false,
+      "description": "A morning of hands-on sensory play for little ones with a parent or caregiver.",
+      "blurb": "A morning of hands-on sensory play for little ones with a parent or caregiver.",
+      "details": "Ages 18 months - 4 years with a parent/caregiver. Registration required, online only; each child registered separately; register for one session only. Valid Westchester Library Card needed for registration. As of Dec 31: both sessions 'Registration is closed because the event is full.' Cost not stated.",
+      "costNote": "check with venue",
+      "dates": [
+        "2027-01-29"
+      ],
+      "startDate": "2027-01-29",
+      "endDate": "2027-01-29",
+      "dateLabel": "Fri, Jan 29, 2027",
+      "timeLabel": "9:30–10:15 AM (second session 10:30–11:15 AM)",
+      "sourceName": "Scarsdale Public Library",
+      "sourceUrl": "https://www.scarsdalelibrary.org/event/sensory-playtime-173299",
+      "sensoryNotes": [
+        "Listed by Scarsdale Public Library as Sensory Playtime.",
+        "Scarsdale Public Library: \"Encourage exploration, problem-solving, curiosity, and creativity in your little one through sensory play.\""
+      ],
+      "occurrences": [
+        {
+          "date": "2027-01-29",
+          "url": "https://www.scarsdalelibrary.org/event/sensory-playtime-173299"
+        }
+      ]
+    },
+    {
+      "id": "scarsdale-2027-02-12-sensory-playtime",
+      "title": "Sensory Playtime (2 sessions)",
+      "venue": "Scarsdale Public Library (Children's Program Room)",
+      "address": "check with venue",
+      "town": "Scarsdale",
+      "area": "central",
+      "areaLabel": "Central Westchester",
+      "category": "library",
+      "ages": "18 months to 4 years",
+      "ageMin": 1,
+      "ageMax": 4,
+      "allAges": false,
+      "description": "A morning of hands-on sensory play for little ones with a parent or caregiver.",
+      "blurb": "A morning of hands-on sensory play for little ones with a parent or caregiver.",
+      "details": "Ages 18 months - 4 years with a parent/caregiver. Registration required, online only; each child registered separately; register for one session only. Valid Westchester Library Card needed for registration. As of Dec 31: 'Registration will open on January 24, 2027 @ 8:00am.' Cost not stated.",
+      "costNote": "check with venue",
+      "dates": [
+        "2027-02-12"
+      ],
+      "startDate": "2027-02-12",
+      "endDate": "2027-02-12",
+      "dateLabel": "Fri, Feb 12, 2027",
+      "timeLabel": "9:30–10:15 AM (second session 10:30–11:15 AM)",
+      "sourceName": "Scarsdale Public Library",
+      "sourceUrl": "https://www.scarsdalelibrary.org/event/sensory-playtime-176991",
+      "sensoryNotes": [
+        "Listed by Scarsdale Public Library as Sensory Playtime.",
+        "Scarsdale Public Library: \"Encourage exploration, problem-solving, curiosity, and creativity in your little one through sensory play.\""
+      ],
+      "occurrences": [
+        {
+          "date": "2027-02-12",
+          "url": "https://www.scarsdalelibrary.org/event/sensory-playtime-176991"
+        }
+      ]
+    },
+    {
+      "id": "hpl-2027-02-02-train-time-february",
+      "title": "Train Time",
+      "venue": "Harrison Public Library (Community Room)",
+      "address": "check with venue",
+      "town": "Harrison",
+      "area": "central",
+      "areaLabel": "Central Westchester",
+      "category": "library",
+      "ages": "All ages",
+      "ageMin": 0,
+      "ageMax": 17,
+      "allAges": true,
+      "description": "Open play with the library's toy trains.",
+      "blurb": "Open play with the library's toy trains.",
+      "details": "All ages. Open play time. Cost and registration not stated.",
+      "costNote": "check with venue",
+      "dates": [
+        "2027-02-02",
+        "2027-02-09",
+        "2027-02-16",
+        "2027-02-23"
+      ],
+      "startDate": "2027-02-02",
+      "endDate": "2027-02-23",
+      "dateLabel": "Tuesdays Feb 2, 9, 16, 23, 2027",
+      "timeLabel": "10:30–11:30 AM",
+      "sourceName": "Harrison Public Library",
+      "sourceUrl": "https://harrisonpl.libcal.com/event/18228433",
+      "sensoryNotes": [],
+      "occurrences": [
+        {
+          "date": "2027-02-02",
+          "url": "https://harrisonpl.libcal.com/event/18228433"
+        },
+        {
+          "date": "2027-02-09",
+          "url": "https://harrisonpl.libcal.com/event/18228434"
+        },
+        {
+          "date": "2027-02-16",
+          "url": "https://harrisonpl.libcal.com/event/18228435"
+        },
+        {
+          "date": "2027-02-23",
+          "url": "https://harrisonpl.libcal.com/event/18228436"
+        }
+      ]
+    },
+    {
+      "id": "hpl-2027-02-04-block-play-february",
+      "title": "Block Play",
+      "venue": "Harrison Public Library (Community Room)",
+      "address": "check with venue",
+      "town": "Harrison",
+      "area": "central",
+      "areaLabel": "Central Westchester",
+      "category": "library",
+      "ages": "All ages",
+      "ageMin": 0,
+      "ageMax": 17,
+      "allAges": true,
+      "description": "Open play with blocks of different sizes and textures.",
+      "blurb": "Open play with blocks of different sizes and textures.",
+      "details": "All ages. Open play time. Cost and registration not stated.",
+      "costNote": "check with venue",
+      "dates": [
+        "2027-02-04",
+        "2027-02-11",
+        "2027-02-18",
+        "2027-02-25"
+      ],
+      "startDate": "2027-02-04",
+      "endDate": "2027-02-25",
+      "dateLabel": "Thursdays Feb 4, 11, 18, 25, 2027",
+      "timeLabel": "10:30–11:30 AM",
+      "sourceName": "Harrison Public Library",
+      "sourceUrl": "https://harrisonpl.libcal.com/event/18228670",
+      "sensoryNotes": [],
+      "occurrences": [
+        {
+          "date": "2027-02-04",
+          "url": "https://harrisonpl.libcal.com/event/18228670"
+        },
+        {
+          "date": "2027-02-11",
+          "url": "https://harrisonpl.libcal.com/event/18228671"
+        },
+        {
+          "date": "2027-02-18",
+          "url": "https://harrisonpl.libcal.com/event/18228672"
+        },
+        {
+          "date": "2027-02-25",
+          "url": "https://harrisonpl.libcal.com/event/18228673"
+        }
+      ]
+    },
+    {
+      "id": "gl-2027-02-22-legos-wee-ones",
+      "title": "Stories and LEGOS for Wee Ones (Pre-K)",
+      "venue": "Byram Shubert Library (Community Room), Greenwich",
+      "address": "check with venue",
+      "town": "Greenwich",
+      "area": "greenwich-stamford",
+      "areaLabel": "Greenwich / Stamford, CT",
+      "category": "library",
+      "ages": "Ages 1 to 5",
+      "ageMin": 1,
+      "ageMax": 5,
+      "allAges": false,
+      "description": "A story followed by open LEGO play with easy-to-build pieces for little hands.",
+      "blurb": "A story followed by open LEGO play with easy-to-build pieces for little hands.",
+      "details": "Preschool ages, 1 to 5. Cost and registration not stated.",
+      "costNote": "check with venue",
+      "dates": [
+        "2027-02-22"
+      ],
+      "startDate": "2027-02-22",
+      "endDate": "2027-02-22",
+      "dateLabel": "Mon, Feb 22, 2027",
+      "timeLabel": "11:00 AM–12:00 PM",
+      "sourceName": "Byram Shubert Library (Community Room), Greenwich",
+      "sourceUrl": "https://greenwichlibrary.libcal.com/event/18360952",
+      "sensoryNotes": [],
+      "occurrences": [
+        {
+          "date": "2027-02-22",
+          "url": "https://greenwichlibrary.libcal.com/event/18360952"
+        }
+      ]
+    },
+    {
+      "id": "gl-2027-02-17-read-to-a-dog",
+      "title": "R.E.A.D. to a Dog (All Ages)",
+      "venue": "Byram Shubert Library (Community Room), Greenwich",
+      "address": "check with venue",
+      "town": "Greenwich",
+      "area": "greenwich-stamford",
+      "areaLabel": "Greenwich / Stamford, CT",
+      "category": "library",
+      "ages": "All ages",
+      "ageMin": 0,
+      "ageMax": 17,
+      "allAges": true,
+      "description": "Children read aloud to a trained therapy dog. The listing describes a relaxed, supportive environment.",
+      "blurb": "Children read aloud to a trained therapy dog.",
+      "details": "All ages. Cost and registration not stated.",
+      "costNote": "check with venue",
+      "dates": [
+        "2027-02-17"
+      ],
+      "startDate": "2027-02-17",
+      "endDate": "2027-02-17",
+      "dateLabel": "Wed, Feb 17, 2027",
+      "timeLabel": "3:15–4:15 PM",
+      "sourceName": "Byram Shubert Library (Community Room), Greenwich",
+      "sourceUrl": "https://greenwichlibrary.libcal.com/event/18292297",
+      "sensoryNotes": [
+        "Byram Shubert Library (Community Room), Greenwich listing: a relaxed, supportive environment."
+      ],
+      "occurrences": [
+        {
+          "date": "2027-02-17",
+          "url": "https://greenwichlibrary.libcal.com/event/18292297"
+        }
+      ]
+    },
+    {
+      "id": "gl-2027-02-11-playdate",
+      "title": "PLAYdate",
+      "venue": "Greenwich Library (Children's Constellation Room)",
+      "address": "check with venue",
+      "town": "Greenwich",
+      "area": "greenwich-stamford",
+      "areaLabel": "Greenwich / Stamford, CT",
+      "category": "library",
+      "ages": "Birth to 5 years",
+      "ageMin": 0,
+      "ageMax": 5,
+      "allAges": false,
+      "description": "A weekly play session for little ones and their caregivers.",
+      "blurb": "A weekly play session for little ones and their caregivers.",
+      "details": "Birth to 5-year-olds with a parent/caregiver. Tickets given out starting at 9:30 AM; space is limited. No admittance after the start (per listing). Cost not stated.",
+      "costNote": "check with venue",
+      "dates": [
+        "2027-02-11",
+        "2027-02-18",
+        "2027-02-25"
+      ],
+      "startDate": "2027-02-11",
+      "endDate": "2027-02-25",
+      "dateLabel": "Thursdays Feb 11, 18, 25, 2027",
+      "timeLabel": "10:00–10:30 AM",
+      "sourceName": "Greenwich Library",
+      "sourceUrl": "https://greenwichlibrary.libcal.com/event/18357996",
+      "sensoryNotes": [],
+      "occurrences": [
+        {
+          "date": "2027-02-11",
+          "url": "https://greenwichlibrary.libcal.com/event/18357996"
+        },
+        {
+          "date": "2027-02-18",
+          "url": "https://greenwichlibrary.libcal.com/event/18357997"
+        },
+        {
+          "date": "2027-02-25",
+          "url": "https://greenwichlibrary.libcal.com/event/18357998"
+        }
+      ]
+    },
+    {
+      "id": "gl-2027-01-27-legos-deirdre",
+      "title": "Legos (Ages 5+)",
+      "venue": "Byram Shubert Library (Community Room), Greenwich",
+      "address": "check with venue",
+      "town": "Greenwich",
+      "area": "greenwich-stamford",
+      "areaLabel": "Greenwich / Stamford, CT",
+      "category": "library",
+      "ages": "Ages 5 and up",
+      "ageMin": 5,
+      "ageMax": 17,
+      "allAges": false,
+      "description": "An open-ended LEGO building session.",
+      "blurb": "An open-ended LEGO building session.",
+      "details": "Ages 5 and up. Cost and registration not stated.",
+      "costNote": "check with venue",
+      "dates": [
+        "2027-01-27",
+        "2027-02-10"
+      ],
+      "startDate": "2027-01-27",
+      "endDate": "2027-02-10",
+      "dateLabel": "Wed, Jan 27 and Wed, Feb 10, 2027",
+      "timeLabel": "4:00–5:00 PM",
+      "sourceName": "Byram Shubert Library (Community Room), Greenwich",
+      "sourceUrl": "https://greenwichlibrary.libcal.com/event/18182220",
+      "sensoryNotes": [],
+      "occurrences": [
+        {
+          "date": "2027-01-27",
+          "url": "https://greenwichlibrary.libcal.com/event/18182220"
+        },
+        {
+          "date": "2027-02-10",
+          "url": "https://greenwichlibrary.libcal.com/event/18358369"
+        }
+      ]
+    },
+    {
+      "id": "gl-2027-02-10-pajama-party",
+      "title": "Pajama Party (Pre-K - 1st Grade)",
+      "venue": "Byram Shubert Library (Community Room), Greenwich",
+      "address": "check with venue",
+      "town": "Greenwich",
+      "area": "greenwich-stamford",
+      "areaLabel": "Greenwich / Stamford, CT",
+      "category": "library",
+      "ages": "Preschool to 1st grade",
+      "ageMin": 3,
+      "ageMax": 7,
+      "allAges": false,
+      "description": "An evening program with cozy stories and snacks; children come dressed in pajamas.",
+      "blurb": "An evening program with cozy stories and snacks; children come dressed in pajamas.",
+      "details": "Preschool to 1st grade. Cost and registration not stated.",
+      "costNote": "check with venue",
+      "dates": [
+        "2027-02-10"
+      ],
+      "startDate": "2027-02-10",
+      "endDate": "2027-02-10",
+      "dateLabel": "Wed, Feb 10, 2027",
+      "timeLabel": "5:00–6:00 PM",
+      "sourceName": "Byram Shubert Library (Community Room), Greenwich",
+      "sourceUrl": "https://greenwichlibrary.libcal.com/event/18358389",
+      "sensoryNotes": [],
+      "occurrences": [
+        {
+          "date": "2027-02-10",
+          "url": "https://greenwichlibrary.libcal.com/event/18358389"
+        }
+      ]
+    },
+    {
+      "id": "gl-2027-02-28-ashforth-family-concert-project-trio",
+      "title": "Ashforth Family Concert: PROJECT Trio",
+      "venue": "Greenwich Library (Berkley Theater)",
+      "address": "check with venue",
+      "town": "Greenwich",
+      "area": "greenwich-stamford",
+      "areaLabel": "Greenwich / Stamford, CT",
+      "category": "library",
+      "ages": "check with venue",
+      "ageMin": null,
+      "ageMax": null,
+      "allAges": false,
+      "description": "A family concert the listing describes as high-energy and interactive.",
+      "blurb": "A family concert the listing describes as high-energy and interactive.",
+      "details": "Listing says: \"Admission: Free and open to the public.\" Doors open 2:45 PM.",
+      "costNote": "The listing says this event is free.",
+      "dates": [
+        "2027-02-28"
+      ],
+      "startDate": "2027-02-28",
+      "endDate": "2027-02-28",
+      "dateLabel": "Sun, Feb 28, 2027",
+      "timeLabel": "3:00–4:00 PM",
+      "sourceName": "Greenwich Library",
+      "sourceUrl": "https://greenwichlibrary.libcal.com/event/17265410",
+      "sensoryNotes": [],
+      "occurrences": [
+        {
+          "date": "2027-02-28",
+          "url": "https://greenwichlibrary.libcal.com/event/17265410"
+        }
+      ]
+    },
+    {
+      "id": "gpl-2027-02-12-music-movement-mindfulness",
+      "title": "Music, Movement and Mindfulness - Children 24 months and older",
+      "venue": "Greenburgh Public Library (Multipurpose Room)",
+      "address": "check with venue",
+      "town": "Greenburgh",
+      "area": "central",
+      "areaLabel": "Central Westchester",
+      "category": "library",
+      "ages": "24 months and older",
+      "ageMin": 2,
+      "ageMax": 17,
+      "allAges": false,
+      "description": "A short music and movement session with mindfulness practices.",
+      "blurb": "A short music and movement session with mindfulness practices.",
+      "details": "Children 24 months and older. Registration required; children may attend only one session. Cost not stated.",
+      "costNote": "check with venue",
+      "dates": [
+        "2027-02-12"
+      ],
+      "startDate": "2027-02-12",
+      "endDate": "2027-02-12",
+      "dateLabel": "Fri, Feb 12, 2027",
+      "timeLabel": "11:00–11:30 AM",
+      "sourceName": "Greenburgh Public Library",
+      "sourceUrl": "https://greenburghlibrary.libcal.com/event/17913703",
+      "sensoryNotes": [],
+      "occurrences": [
+        {
+          "date": "2027-02-12",
+          "url": "https://greenburghlibrary.libcal.com/event/17913703"
+        }
+      ]
+    },
+    {
+      "id": "gpl-2027-01-29-puzzle-party",
+      "title": "National Puzzle Day Puzzle Party",
+      "venue": "Greenburgh Public Library (Children's Program Room)",
+      "address": "check with venue",
+      "town": "Greenburgh",
+      "area": "central",
+      "areaLabel": "Central Westchester",
+      "category": "library",
+      "ages": "Ages 3 and up",
+      "ageMin": 3,
+      "ageMax": 17,
+      "allAges": false,
+      "description": "A drop-in puzzle afternoon with word puzzles, mazes, and jigsaw puzzles.",
+      "blurb": "A drop-in puzzle afternoon with word puzzles, mazes, and jigsaw puzzles.",
+      "details": "Families with children ages 3 and up. Drop-in; no registration required. Cost not stated.",
+      "costNote": "check with venue",
+      "dates": [
+        "2027-01-29"
+      ],
+      "startDate": "2027-01-29",
+      "endDate": "2027-01-29",
+      "dateLabel": "Fri, Jan 29, 2027",
+      "timeLabel": "2:00–4:00 PM",
+      "sourceName": "Greenburgh Public Library",
+      "sourceUrl": "https://greenburghlibrary.libcal.com/event/18003101",
+      "sensoryNotes": [],
+      "occurrences": [
+        {
+          "date": "2027-01-29",
+          "url": "https://greenburghlibrary.libcal.com/event/18003101"
+        }
+      ]
+    },
+    {
+      "id": "ipl-2027-02-02-music-movement-february",
+      "title": "Music & Movement",
+      "venue": "Irvington Public Library (Program Room)",
+      "address": "check with venue",
+      "town": "Irvington",
+      "area": "southern",
+      "areaLabel": "Southern Westchester",
+      "category": "library",
+      "ages": "Walking toddlers to preschool age",
+      "ageMin": 1,
+      "ageMax": 5,
+      "allAges": false,
+      "description": "Songs, dancing, parachute time, and bubbles.",
+      "blurb": "Songs, dancing, parachute time, and bubbles.",
+      "details": "Walking toddlers to preschool age. Registration limited to 18 children; no walk-ins; sign up for each week individually. Cost not stated.",
+      "costNote": "check with venue",
+      "dates": [
+        "2027-02-02",
+        "2027-02-09",
+        "2027-02-23"
+      ],
+      "startDate": "2027-02-02",
+      "endDate": "2027-02-23",
+      "dateLabel": "Tue, Feb 2, 9, 23, 2027",
+      "timeLabel": "10:00–10:30 AM (second session 10:45–11:15 AM)",
+      "sourceName": "Irvington Public Library",
+      "sourceUrl": "https://irvingtonlibrary.libcal.com/event/18042798",
+      "sensoryNotes": [],
+      "occurrences": [
+        {
+          "date": "2027-02-02",
+          "url": "https://irvingtonlibrary.libcal.com/event/18042798"
+        },
+        {
+          "date": "2027-02-02",
+          "url": "https://irvingtonlibrary.libcal.com/event/18042838"
+        },
+        {
+          "date": "2027-02-09",
+          "url": "https://irvingtonlibrary.libcal.com/event/18042799"
+        },
+        {
+          "date": "2027-02-09",
+          "url": "https://irvingtonlibrary.libcal.com/event/18042839"
+        },
+        {
+          "date": "2027-02-23",
+          "url": "https://irvingtonlibrary.libcal.com/event/18042801"
+        },
+        {
+          "date": "2027-02-23",
+          "url": "https://irvingtonlibrary.libcal.com/event/18042841"
+        }
+      ]
+    },
+    {
+      "id": "ipl-2027-02-19-open-crafts",
+      "title": "Open Crafts",
+      "venue": "Irvington Public Library (Program Room)",
+      "address": "check with venue",
+      "town": "Irvington",
+      "area": "southern",
+      "areaLabel": "Southern Westchester",
+      "category": "library",
+      "ages": "Ages 4 and up",
+      "ageMin": 4,
+      "ageMax": 17,
+      "allAges": false,
+      "description": "Open craft time with simple winter crafts.",
+      "blurb": "Open craft time with simple winter crafts.",
+      "details": "Ages 4 and up. No registration required. Cost not stated.",
+      "costNote": "check with venue",
+      "dates": [
+        "2027-02-19"
+      ],
+      "startDate": "2027-02-19",
+      "endDate": "2027-02-19",
+      "dateLabel": "Fri, Feb 19, 2027",
+      "timeLabel": "2:00–3:30 PM",
+      "sourceName": "Irvington Public Library",
+      "sourceUrl": "https://irvingtonlibrary.libcal.com/event/18121222",
+      "sensoryNotes": [],
+      "occurrences": [
+        {
+          "date": "2027-02-19",
+          "url": "https://irvingtonlibrary.libcal.com/event/18121222"
+        }
+      ]
+    },
+    {
+      "id": "ipl-2027-02-01-lego-club",
+      "title": "Lego Club",
+      "venue": "Irvington Public Library",
+      "address": "check with venue",
+      "town": "Irvington",
+      "area": "southern",
+      "areaLabel": "Southern Westchester",
+      "category": "library",
+      "ages": "Ages 5 and up",
+      "ageMin": 5,
+      "ageMax": 17,
+      "allAges": false,
+      "description": "Building with the library's Legos.",
+      "blurb": "Building with the library's Legos.",
+      "details": "Ages 5 & up. Cost and registration not stated.",
+      "costNote": "check with venue",
+      "dates": [
+        "2027-02-01"
+      ],
+      "startDate": "2027-02-01",
+      "endDate": "2027-02-01",
+      "dateLabel": "Mon, Feb 1, 2027",
+      "timeLabel": "3:45–4:30 PM",
+      "sourceName": "Irvington Public Library",
+      "sourceUrl": "https://irvingtonlibrary.libcal.com/event/18094324",
+      "sensoryNotes": [],
+      "occurrences": [
+        {
+          "date": "2027-02-01",
+          "url": "https://irvingtonlibrary.libcal.com/event/18094324"
+        }
+      ]
+    }
+  ]
+}
