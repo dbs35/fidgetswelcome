@@ -9,7 +9,9 @@
   },
   // Required by `npx wrangler preview`, which Workers Builds runs for pull requests.
   "previews": {},
+  // Workers Builds currently has no dashboard build command, so deploy and
+  // preview must install and build before uploading dist/.
   "build": {
-    "command": "npm run build"
+    "command": "npm ci && npm run build"
   }
 }

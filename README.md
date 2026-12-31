@@ -37,6 +37,10 @@ node scripts/import-candidates.js /path/to/candidates.json
 
 This repo is set up for the Cloudflare Worker already named `fidgetswelcome` and connected to this GitHub repo. The site is static. `wrangler.jsonc` tells Cloudflare to serve the files in `dist/`.
 
+The Worker currently has no dashboard build command. Workers Builds goes straight to `npx wrangler deploy`. The Wrangler custom build in `wrangler.jsonc` runs `npm ci && npm run build` so `dist/` exists before the upload.
+
+Setting the dashboard build command to `npm run build` is also fine. If both are set, the site may build twice.
+
 A Cloudflare API token was not available in this environment, so the first successful deploy still depends on the connected Worker build.
 
 ### Worker build settings
@@ -46,7 +50,7 @@ If a build fails, open the `fidgetswelcome` Worker in the Cloudflare dashboard a
 | Setting | Value |
 | --- | --- |
 | Production branch | `main` |
-| Build command | `npm run build` |
+| Build command | Leave blank, or set `npm run build` |
 | Deploy command | `npx wrangler deploy` |
 | Preview command | `npx wrangler preview` |
 | Root directory | `/` (leave blank) |
