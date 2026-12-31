@@ -10,7 +10,7 @@
     "deploy": "npm run build && wrangler deploy"
   },
   "engines": {
-    "node": ">=18"
+    "node": ">=22.19.0"
   },
   "devDependencies": {
     "wrangler": "^4.177.0"

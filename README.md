@@ -50,7 +50,7 @@ If a build fails, open the `fidgetswelcome` Worker in the Cloudflare dashboard a
 | Deploy command | `npx wrangler deploy` |
 | Preview command | `npx wrangler preview` |
 | Root directory | `/` (leave blank) |
-| Node.js version | `22` (optional environment variable `NODE_VERSION=22`) |
+| Node.js version | `22` or newer. Wrangler 4.177 needs Node `>=22.19.0`. Set build variable `NODE_VERSION=22` if the default is older. |
 
 The Worker name in the dashboard must stay `fidgetswelcome`, matching `wrangler.jsonc`.
 
