@@ -1,5 +1,11 @@
 (function () {
-  const CHECK = "check with venue";
+  const AGE_BANDS = {
+    "0-2": [0, 2],
+    "3-5": [3, 5],
+    "6-8": [6, 8],
+    "9-12": [9, 12],
+    "13-17": [13, 17],
+  };
 
   function nyToday() {
     return new Intl.DateTimeFormat("en-CA", {
@@ -55,8 +61,9 @@
     if (!age) return true;
     if (event.allAges) return true;
     if (event.ageMin == null || event.ageMax == null) return true;
-    const value = Number(age);
-    return event.ageMin <= value && event.ageMax >= value;
+    const band = AGE_BANDS[age];
+    if (!band) return true;
+    return event.ageMin <= band[1] && event.ageMax >= band[0];
   }
 
   function textMatches(event, query) {
@@ -104,6 +111,14 @@
     };
   }
 
+  function matchingCards(browsing) {
+    return [...document.querySelectorAll("[data-event-id]:not(.hidden)")].filter((card) => {
+      if (card.closest("[data-home-section]") && browsing) return false;
+      if (card.closest("[data-filtered-results]") && !browsing) return false;
+      return true;
+    });
+  }
+
   function applyFilters() {
     const form = document.querySelector("[data-filters]");
     if (!form || !window.FW_EVENTS) return;
@@ -112,7 +127,6 @@
     const filters = readFilters(form);
     const browsing = Boolean(filters.date || filters.area || filters.age || filters.category || filters.q);
     const cards = document.querySelectorAll("[data-event-id]");
-    let visible = 0;
 
     cards.forEach((card) => {
       const event = window.FW_EVENTS.find((item) => item.id === card.dataset.eventId);
@@ -127,24 +141,14 @@
       card.classList.toggle("hidden", !show);
     });
 
-    const visibleCards = [...document.querySelectorAll("[data-event-id]:not(.hidden)")].filter((card) => {
-      if (!browsing && card.closest("[data-filtered-results]")) return false;
-      if (browsing && card.closest("[data-home-section]")) return false;
-      return !card.closest(".hidden");
-    });
-    visible = visibleCards.length;
-
-    document.querySelectorAll("[data-section]").forEach((section) => {
-      const anyVisible = section.querySelector("[data-event-id]:not(.hidden)");
-      section.classList.toggle("hidden", !anyVisible && Boolean(filters.date || filters.area || filters.age || filters.category || filters.q));
-    });
-
     const filtered = document.querySelector("[data-filtered-results]");
     if (filtered) filtered.classList.toggle("hidden", !browsing);
 
-    const homeSections = document.querySelectorAll("[data-home-section]");
-    homeSections.forEach((section) => section.classList.toggle("hidden", browsing));
+    document.querySelectorAll("[data-home-section]").forEach((section) => {
+      section.classList.toggle("hidden", browsing);
+    });
 
+    const visible = matchingCards(browsing).length;
     const count = document.querySelector("[data-result-count]");
     if (count) count.textContent = visible + (visible === 1 ? " event" : " events");
 

@@ -33,20 +33,44 @@ You can also pass a path:
 node scripts/import-candidates.js /path/to/candidates.json
 ```
 
-## Cloudflare Pages
+## Cloudflare
 
-This repo is meant to deploy with Cloudflare Pages connected to GitHub. The site is not hosted on Grok Build.
+This repo is set up for the Cloudflare Worker already named `fidgetswelcome` and connected to this GitHub repo. The site is static. `wrangler.jsonc` tells Cloudflare to serve the files in `dist/`.
 
-A Cloudflare API token was not available in this environment, so the Pages project still needs to be connected in the Cloudflare dashboard.
+A Cloudflare API token was not available in this environment, so the first successful deploy still depends on the connected Worker build.
 
-### Connect the GitHub repo
+### Worker build settings
 
-1. Sign in to the [Cloudflare dashboard](https://dash.cloudflare.com/).
-2. Open **Workers & Pages**.
-3. Choose **Create application**. If Cloudflare shows Workers first, use the link at the bottom to continue to **Pages**.
-4. Choose **Import an existing Git repository**.
-5. Connect GitHub if asked, then select `dbs35/fidgetswelcome`.
-6. Use these build settings:
+If a build fails, open the `fidgetswelcome` Worker in the Cloudflare dashboard and check **Settings → Build**:
+
+| Setting | Value |
+| --- | --- |
+| Production branch | `main` |
+| Build command | `npm run build` |
+| Deploy command | `npx wrangler deploy` |
+| Preview command | `npx wrangler preview` |
+| Root directory | `/` (leave blank) |
+| Node.js version | `22` (optional environment variable `NODE_VERSION=22`) |
+
+The Worker name in the dashboard must stay `fidgetswelcome`, matching `wrangler.jsonc`.
+
+After a successful production deploy, Cloudflare serves the site at the Worker's `*.workers.dev` URL.
+
+### Attach fidgetswelcome.com
+
+The domain is already on Cloudflare. `www.fidgetswelcome.com` currently shows a registrar parking page, and the apex domain returns a 522 until it is attached to the Worker.
+
+1. Open the `fidgetswelcome` Worker.
+2. Go to **Settings → Domains & Routes → Add → Custom Domain**.
+3. Add `fidgetswelcome.com` and select **Add Custom Domain**.
+4. Repeat for `www.fidgetswelcome.com` if you want the www host as well.
+5. Confirm the DNS records Cloudflare creates.
+
+Cloudflare will not attach a custom domain to a hostname that already has a CNAME. If `www` still points at the parking page, remove that CNAME first, then add the Worker custom domain.
+
+### Pages alternative
+
+If you prefer Cloudflare Pages instead of the Worker:
 
 | Setting | Value |
 | --- | --- |
@@ -55,24 +79,8 @@ A Cloudflare API token was not available in this environment, so the Pages proje
 | Build command | `npm run build` |
 | Build output directory | `dist` |
 | Root directory | `/` (leave blank) |
-| Node.js version | `22` (optional environment variable `NODE_VERSION=22`) |
 
-7. Save and deploy. Cloudflare will give the project a `*.pages.dev` URL.
-
-After the first production deploy, every push to `main` rebuilds the live site.
-
-### Attach fidgetswelcome.com
-
-The domain is already on Cloudflare.
-
-1. Open the Pages project.
-2. Go to **Custom domains**.
-3. Choose **Set up a custom domain**.
-4. Add `fidgetswelcome.com`.
-5. Repeat for `www.fidgetswelcome.com` if you want the www host as well.
-6. Confirm the DNS records Cloudflare proposes. Because the zone is already on Cloudflare, Pages can create the needed CNAME records.
-
-The custom domain will serve the site after the production deployment is live.
+Then attach `fidgetswelcome.com` under the Pages project's **Custom domains**.
 
 ## Editorial notes
 

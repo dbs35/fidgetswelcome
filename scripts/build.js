@@ -155,11 +155,11 @@ function filterForm() {
       <label>Age
         <select name="age">
           <option value="">Any age</option>
-          <option value="1">0–2</option>
-          <option value="4">3–5</option>
-          <option value="7">6–8</option>
-          <option value="10">9–12</option>
-          <option value="15">13–17</option>
+          <option value="0-2">0–2</option>
+          <option value="3-5">3–5</option>
+          <option value="6-8">6–8</option>
+          <option value="9-12">9–12</option>
+          <option value="13-17">13–17</option>
         </select>
       </label>
       <label>Category

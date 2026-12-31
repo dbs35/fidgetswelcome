@@ -1,0 +1,13 @@
+{
+  // Static site for the Cloudflare Worker already named fidgetswelcome.
+  // There is no Worker script. Cloudflare serves the files in dist/.
+  "name": "fidgetswelcome",
+  "compatibility_date": "2026-12-31",
+  "assets": {
+    "directory": "./dist",
+    "not_found_handling": "404-page"
+  },
+  "build": {
+    "command": "npm run build"
+  }
+}
